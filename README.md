@@ -92,28 +92,5 @@ id = "替换为你的KV_ID"
 [[r2_buckets]]
 binding = "R2"
 bucket_name = "corporate-uploads"
-npx wrangler deploy
-corporate-site/
-├── wrangler.toml     # Worker 部署配置（绑定KV和R2）
-├── package.json      # Node.js 项目配置
-├── README.md         # 本文档
-└── src/
-    └── index.js      # Worker 主代码
-                        ├── 路由系统
-                        ├── 认证模块（登录/会话/密码）
-                        ├── 前台页面（首页/文章列表/详情）
-                        ├── 后台管理（仪表盘/文章/服务/投票/设置）
-                        ├── API（投票/留言/图片上传）
-                        └── CSS样式（前台+后台）
-常见问题
-
-Q: 部署报 fetch failed
-A: 需要设置代理，参考上方网络代理配置。
 
 
-Q: 忘记后台密码
-A: 在 Cloudflare Dashboard 的 KV 中删除 cfg 键，重置为默认密码 admin。
-
-
-Q: 图片上传失败
-A: 检查 wrangler.toml 中 R2 的 bucket_name 是否正确，桶是否已创建。
