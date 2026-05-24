@@ -1,0 +1,11 @@
+﻿name = "corporate-site"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "63b883143f904d5ab6a52b9e706532fe"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "corporate-uploads"
